@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="J.L.D Productions — photography, portraits, moments and stories captured with intention.">
+  <title>J.L.D Productions | Photography</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header" id="home">
+    <a class="brand-mark" href="#home" aria-label="J.L.D Productions home">J.L.D<span>PRODUCTIONS</span></a>
+    <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">MENU <span>＋</span></button>
+    <nav class="nav-links" aria-label="Main navigation">
+      <a href="#about">About</a><a href="#gallery">Gallery</a><a href="#behind">Behind the Camera</a><a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-photo-wrap">
+        <img class="hero-photo" src="assets/photographer-portrait.jpg" alt="Photographer portrait">
+      </div>
+      <div class="hero-copy">
+        <p class="eyebrow">A photographer's point of view</p>
+        <h1>J.L.D <em>Productions</em></h1>
+        <p class="tagline">No moment missed, no shot wasted.</p>
+        <a class="text-link" href="#gallery">Explore my work <span>↘</span></a>
+      </div>
+      <div class="hero-index">01 / 04</div>
+    </section>
+
+    <section class="intro section-pad" id="about">
+      <div class="section-kicker">01 — A little about me</div>
+      <div class="intro-grid">
+        <h2>More than a picture.<br><em>A moment that stays.</em></h2>
+        <div class="intro-text">
+          <p>Hi!! I'm the photographer behind J.L.D Productions. Photography is more than just taking pictures to me. It's about capturing moments, telling stories, and creating memories that last a lifetime.</p>
+          <p>From portraits to places and the little details in between. I love finding the story in front of my lens and preserving it in a way that feels genuine.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="gallery-section section-pad" id="gallery">
+      <div class="section-heading">
+        <div><div class="section-kicker">02 — Photographs</div><h2>A deeper look <em>into my lens.</em></h2></div>
+        <p>A collection of people, places, light, and moments.</p>
+      </div>
+      <div class="gallery-grid">
+        <button class="gallery-item tall" data-full="assets/portrait-bouquet.jpg" aria-label="View portrait with flowers">
+          <img src="assets/portrait-bouquet.jpg" alt="Black and white portrait holding flowers"><span>Portraits / 01</span>
+        </button>
+        <button class="gallery-item wide" data-full="assets/john-deere-snow.jpg" aria-label="View snowy landscape">
+          <img src="assets/john-deere-snow.jpg" alt="Snowy outdoor scene with a wooden shelter"><span>Places / 02</span>
+        </button>
+        <button class="gallery-item landscape" data-full="assets/ski-lift.jpg" aria-label="View ski lift photograph">
+          <img src="assets/ski-lift.jpg" alt="Ski lift in a winter landscape"><span>Details / 03</span>
+        </button>
+        <button class="gallery-item landscape" data-full="assets/mountain-sunset.jpg" aria-label="View mountain sunset">
+          <img src="assets/mountain-sunset.jpg" alt="Mountain landscape at sunset"><span>Landscapes / 04</span>
+        </button>
+		
+	<!-- NEW PHOTO 1 -->
+	<button class="gallery-item large" data-full="assets/photo1.jpg" aria-label="View fashion portrait">
+        <img src="assets/photo1.jpg" alt="Events">
+		<span>Editorial / 05</span>
+        </button>
+		
+	 <!-- NEW PHOTO 2 -->
+        <button class="gallery-item small" data-full="assets/photo2.jpg" aria-label="View editorial portrait">
+        <img src="assets/photo2.jpg" alt="Lifestyle">
+		<span>Moments / 06</span>
+        </button>
+      </div>
+      <p class="gallery-note"> </p>
+    </section>
+
+    <section class="behind section-pad" id="behind">
+      <div class="section-kicker">03 — The person behind the lens</div>
+      <div class="behind-grid">
+        <div class="behind-image"><img src="assets/behind-camera.jpg" alt="Photographer holding a camera"></div>
+        <div class="behind-copy">
+          <p class="eyebrow">Behind the camera</p>
+          <h2>Every frame<br>has a <em>feeling.</em></h2>
+          <p>I enjoy the process just as much as the final image! Noticing the light, finding the right angle, and making space for a moment to happen naturally.</p>
+          <a class="outline-link" href="#contact">Let's connect <span>↗</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="quote-band">
+      <p>“Those who do original work in any field do so<br> because they mine themselves deeply and bring up what is personal.”</p>
+      <span>— Ralph Steiner</span>
+    </section>
+  </main>
+
+  <footer class="footer section-pad" id="contact">
+    <div class="section-kicker">04 — Get in touch</div>
+    <h2>Have a moment<br>you want to <em>remember?</em></h2>
+    <div class="footer-bottom">
+      <a class="social-link" href="https://www.instagram.com/j.l.d_photography/" target="_blank" rel="noopener noreferrer">@j.l.d_photography ↗</a>
+      <span>© <span id="year"></span> J.L.D Productions</span>
+      <a href="#home">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <div class="lightbox" aria-hidden="true">
+    <button class="lightbox-close" aria-label="Close image">×</button>
+    <img src="" alt="Expanded photograph">
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
